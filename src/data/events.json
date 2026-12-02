@@ -1,4 +1,23 @@
 {
-  "season": null,
-  "events": []
+  "season": 2027,
+  "events": [
+    {
+      "key": "2027onsca",
+      "name": "ONT District Centennial College Event",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-14",
+      "city": "Scarborough",
+      "state_prov": "ON",
+      "country": "Canada"
+    },
+    {
+      "key": "2027onham",
+      "name": "ONT District McMaster University Event",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-04",
+      "city": "Hamilton",
+      "state_prov": "ON",
+      "country": "Canada"
+    }
+  ]
 }

@@ -1,44 +1,440 @@
 [
-  { "year": 2020, "award": "District Event Winner", "event": "Durham College District Event", "type": 1 },
-  { "year": 2019, "award": "District Chairman's Award", "event": "Ryerson University District Event", "type": 0 },
-  { "year": 2019, "award": "District Event Winner", "event": "Ryerson University District Event", "type": 1 },
-  { "year": 2017, "award": "Industrial Design Award", "event": "Ryerson University District Event", "type": null },
-  { "year": 2017, "award": "Excellence in Engineering Award", "event": "McMaster University District Event", "type": null },
-  { "year": 2016, "award": "Championship Subdivision Winner", "event": "Newton Division", "type": 1 },
-  { "year": 2015, "award": "Excellence in Engineering Award", "event": "Greater Toronto Central Regional", "type": null },
-  { "year": 2015, "award": "Creativity Award", "event": "Archimedes Division", "type": null },
-  { "year": 2014, "award": "Regional Winner", "event": "North Bay Regional", "type": 1 },
-  { "year": 2014, "award": "Industrial Design Award", "event": "North Bay Regional", "type": null },
-  { "year": 2012, "award": "Creativity Award", "event": "Greater Toronto East Regional", "type": null },
-  { "year": 2012, "award": "Judges' Award", "event": "Buckeye Regional", "type": null },
-  { "year": 2012, "award": "Engineering Excellence Award", "event": "Greater Toronto West Regional", "type": null },
-  { "year": 2011, "award": "Entrepreneurship Award", "event": "Greater Toronto East Regional", "type": null },
-  { "year": 2010, "award": "Regional Chairman's Award", "event": "Greater Toronto Regional", "type": 0 },
-  { "year": 2010, "award": "Industrial Design Award", "event": "Finger Lakes Regional", "type": null },
-  { "year": 2009, "award": "Regional Winner", "event": "Finger Lakes Regional", "type": 1 },
-  { "year": 2009, "award": "Leadership in Controls Award", "event": "Finger Lakes Regional", "type": null },
-  { "year": 2009, "award": "Industrial Design Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2008, "award": "Driving Tomorrow's Technology Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2008, "award": "Autodesk Visualization Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2008, "award": "Gracious Professionalism Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2007, "award": "Autodesk Visualization Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2007, "award": "Sportsmanship Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2007, "award": "Judges' Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2007, "award": "Website Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2006, "award": "Judges' Award", "event": "Finger Lakes Regional", "type": null },
-  { "year": 2006, "award": "Driving Tomorrow's Technology Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2006, "award": "Website Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2006, "award": "Regional Woodie Flowers Award (Shawn Lim)", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2006, "award": "Website Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2005, "award": "Sportsmanship Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2005, "award": "Website Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2005, "award": "Creativity Award", "event": "Waterloo Regional", "type": null },
-  { "year": 2005, "award": "Entrepreneurship Award", "event": "Southern California Regional", "type": null },
-  { "year": 2004, "award": "Website Award", "event": "Pittsburgh Regional", "type": null },
-  { "year": 2004, "award": "Sportsmanship Award", "event": "Greater Toronto Regional", "type": null },
-  { "year": 2004, "award": "Website Design Award", "event": "Einstein Field, FIRST Championship", "type": null },
-  { "year": 2003, "award": "Regional Winner", "event": "West Michigan Regional", "type": 1 },
-  { "year": 2002, "award": "Regional Chairman's Award", "event": "Canadian Regional", "type": 0 },
-  { "year": 2001, "award": "Judges' Award", "event": "Great Lakes Regional", "type": null },
-  { "year": 1998, "award": "Special Judges' Award", "event": "National Championship", "type": null }
+  {
+    "year": 2026,
+    "award": "Autonomous Award sponsored by Google.org",
+    "event": "ONT District Georgian College Event",
+    "type": 71
+  },
+  {
+    "year": 2026,
+    "award": "District Event Winner",
+    "event": "ONT District Georgian College Event",
+    "type": 1
+  },
+  {
+    "year": 2026,
+    "award": "District Championship FIRST Leadership Award Semi-Finalist (Sarthak P)",
+    "event": "ONT District Durham College Event",
+    "type": 4
+  },
+  {
+    "year": 2026,
+    "award": "District Event Finalist",
+    "event": "ONT District Durham College Event",
+    "type": 2
+  },
+  {
+    "year": 2025,
+    "award": "Gracious Professionalism Award",
+    "event": "FIRST Ontario Provincial Championship - Technology Division",
+    "type": 11
+  },
+  {
+    "year": 2025,
+    "award": "Creativity Award sponsored by Rockwell Automation",
+    "event": "ONT District McMaster University",
+    "type": 20
+  },
+  {
+    "year": 2025,
+    "award": "District Event Winner",
+    "event": "ONT District Centennial College Event",
+    "type": 1
+  },
+  {
+    "year": 2024,
+    "award": "District Engineering Inspiration Award",
+    "event": "ONT District Durham College Event",
+    "type": 9
+  },
+  {
+    "year": 2024,
+    "award": "Creativity Award sponsored by Rockwell Automation",
+    "event": "ONT District Centennial College Event",
+    "type": 20
+  },
+  {
+    "year": 2020,
+    "award": "District Event Winner",
+    "event": "ONT District Durham College Event",
+    "type": 1
+  },
+  {
+    "year": 2020,
+    "award": "Quality Award sponsored by Motorola Solutions Foundation",
+    "event": "ONT District Durham College Event",
+    "type": 17
+  },
+  {
+    "year": 2019,
+    "award": "District Championship Finalist",
+    "event": "FIRST Ontario Provincial Championship - Science Division",
+    "type": 2
+  },
+  {
+    "year": 2019,
+    "award": "Excellence in Engineering Award sponsored by Delphi",
+    "event": "FIRST Ontario Provincial Championship - Science Division",
+    "type": 21
+  },
+  {
+    "year": 2019,
+    "award": "District Chairman's Award",
+    "event": "ONT District Ryerson University Event",
+    "type": 0
+  },
+  {
+    "year": 2019,
+    "award": "District Event Winner",
+    "event": "ONT District Ryerson University Event",
+    "type": 1
+  },
+  {
+    "year": 2019,
+    "award": "Autonomous Award sponsored by Ford",
+    "event": "ONT District Durham College Event",
+    "type": 71
+  },
+  {
+    "year": 2018,
+    "award": "Team Spirit Award sponsored by FCA Foundation",
+    "event": "ONT District McMaster University Event",
+    "type": 30
+  },
+  {
+    "year": 2017,
+    "award": "Excellence in Engineering Award sponsored by Delphi",
+    "event": "ONT District - McMaster University Event",
+    "type": 21
+  },
+  {
+    "year": 2017,
+    "award": "Industrial Design Award sponsored by General Motors",
+    "event": "ONT District - Ryerson University Event",
+    "type": 16
+  },
+  {
+    "year": 2016,
+    "award": "Championship Subdivision Winner",
+    "event": "Newton Division",
+    "type": 1
+  },
+  {
+    "year": 2015,
+    "award": "Creativity Award sponsored by Xerox",
+    "event": "Archimedes Division ",
+    "type": 20
+  },
+  {
+    "year": 2015,
+    "award": "Volunteer of the Year (Parth Patel)",
+    "event": "Waterloo Regional",
+    "type": 5
+  },
+  {
+    "year": 2015,
+    "award": "Volunteer of the Year (Karsin Lam)",
+    "event": "Greater Toronto East Regional",
+    "type": 5
+  },
+  {
+    "year": 2015,
+    "award": "Excellence in Engineering Award sponsored by Delphi",
+    "event": "Greater Toronto Central Regional",
+    "type": 21
+  },
+  {
+    "year": 2015,
+    "award": "Regional Finalists",
+    "event": "Greater Toronto Central Regional",
+    "type": 2
+  },
+  {
+    "year": 2014,
+    "award": "Industrial Design Award sponsored by General Motors",
+    "event": "North Bay Regional",
+    "type": 16
+  },
+  {
+    "year": 2014,
+    "award": "Regional Winner",
+    "event": "North Bay Regional",
+    "type": 1
+  },
+  {
+    "year": 2014,
+    "award": "Volunteer of the Year (Honson Lam)",
+    "event": "Greater Toronto East Regional ",
+    "type": 5
+  },
+  {
+    "year": 2014,
+    "award": "Regional Finalist",
+    "event": "Greater Toronto West Regional",
+    "type": 2
+  },
+  {
+    "year": 2012,
+    "award": "Engineering Excellence Award sponsored by Delphi",
+    "event": "Greater Toronto West Regional",
+    "type": 21
+  },
+  {
+    "year": 2012,
+    "award": "Judges Award",
+    "event": "Buckeye Regional",
+    "type": 13
+  },
+  {
+    "year": 2012,
+    "award": "Regional Finalist",
+    "event": "Buckeye Regional",
+    "type": 2
+  },
+  {
+    "year": 2012,
+    "award": "Creativity Award sponsored by Xerox",
+    "event": "Greater Toronto East Regional",
+    "type": 20
+  },
+  {
+    "year": 2012,
+    "award": "Regional Finalists",
+    "event": "Greater Toronto East Regional",
+    "type": 2
+  },
+  {
+    "year": 2011,
+    "award": "Galileo - Division Finalist",
+    "event": "Galileo Division",
+    "type": 2
+  },
+  {
+    "year": 2011,
+    "award": "Entrepreneurship Award sponsored by Kleiner Perkins Caufield and Byers",
+    "event": "Greater Toronto East Regional",
+    "type": 22
+  },
+  {
+    "year": 2011,
+    "award": "Finalist",
+    "event": "Greater Toronto East Regional",
+    "type": 2
+  },
+  {
+    "year": 2010,
+    "award": "Finalist",
+    "event": "Greater Toronto Regional",
+    "type": 2
+  },
+  {
+    "year": 2010,
+    "award": "Regional Chairman's Award",
+    "event": "Greater Toronto Regional",
+    "type": 0
+  },
+  {
+    "year": 2010,
+    "award": "Finalist",
+    "event": "Finger Lakes Regional",
+    "type": 2
+  },
+  {
+    "year": 2010,
+    "award": "Industrial Design sponsored by General Motors",
+    "event": "Finger Lakes Regional",
+    "type": 16
+  },
+  {
+    "year": 2009,
+    "award": "Curie - Division Finalist",
+    "event": "Curie Division",
+    "type": 2
+  },
+  {
+    "year": 2009,
+    "award": "General Motors Industrial Design Award",
+    "event": "Greater Toronto Regional",
+    "type": 16
+  },
+  {
+    "year": 2009,
+    "award": "Regional Finalist",
+    "event": "Greater Toronto Regional",
+    "type": 2
+  },
+  {
+    "year": 2009,
+    "award": "Leadership in Controls",
+    "event": "Finger Lakes Regional",
+    "type": 38
+  },
+  {
+    "year": 2009,
+    "award": "Regional Winner",
+    "event": "Finger Lakes Regional",
+    "type": 1
+  },
+  {
+    "year": 2008,
+    "award": "Autodesk Visualization Award",
+    "event": "Greater Toronto Regional",
+    "type": 32
+  },
+  {
+    "year": 2008,
+    "award": "Johnson & Johnson Gracious Professionalism",
+    "event": "Greater Toronto Regional",
+    "type": 11
+  },
+  {
+    "year": 2008,
+    "award": "Delphi \"Driving Tomorrow's Technology\" Award",
+    "event": "Waterloo Regional",
+    "type": 26
+  },
+  {
+    "year": 2008,
+    "award": "Regional Finalist",
+    "event": "Waterloo Regional",
+    "type": 2
+  },
+  {
+    "year": 2007,
+    "award": "Website Award",
+    "event": "Greater Toronto Regional",
+    "type": 31
+  },
+  {
+    "year": 2007,
+    "award": "Autodesk Visualization Award",
+    "event": "Waterloo Regional",
+    "type": 32
+  },
+  {
+    "year": 2007,
+    "award": "Johnson & Johnson Sportsmanship Award",
+    "event": "Waterloo Regional",
+    "type": 19
+  },
+  {
+    "year": 2007,
+    "award": "Judges Award",
+    "event": "Waterloo Regional",
+    "type": 13
+  },
+  {
+    "year": 2006,
+    "award": "Regional Woodie Flowers Award (Shawn Lim (188))",
+    "event": "Greater Toronto Regional",
+    "type": 3
+  },
+  {
+    "year": 2006,
+    "award": "Website Award",
+    "event": "Greater Toronto Regional",
+    "type": 31
+  },
+  {
+    "year": 2006,
+    "award": "Delphi \"Driving Tommorow's Technology\" Award",
+    "event": "Waterloo Regional",
+    "type": 26
+  },
+  {
+    "year": 2006,
+    "award": "Regional Finalist",
+    "event": "Waterloo Regional",
+    "type": 2
+  },
+  {
+    "year": 2006,
+    "award": "Website Award",
+    "event": "Waterloo Regional",
+    "type": 31
+  },
+  {
+    "year": 2006,
+    "award": "Judges' Award",
+    "event": "Finger Lakes Regional",
+    "type": 13
+  },
+  {
+    "year": 2005,
+    "award": "Entrepreneurship",
+    "event": "Southern California Regional",
+    "type": 22
+  },
+  {
+    "year": 2005,
+    "award": "Johnson and Johnson Sportsmanship",
+    "event": "Waterloo Regional",
+    "type": 19
+  },
+  {
+    "year": 2005,
+    "award": "Website",
+    "event": "Waterloo Regional",
+    "type": 31
+  },
+  {
+    "year": 2005,
+    "award": "Xerox Creativity",
+    "event": "Waterloo Regional",
+    "type": 20
+  },
+  {
+    "year": 2004,
+    "award": "Website Design Award",
+    "event": "Einstein Field",
+    "type": 31
+  },
+  {
+    "year": 2004,
+    "award": "Johnson & Johnson Sportsmanship Award",
+    "event": "Greater Toronto Regional",
+    "type": 19
+  },
+  {
+    "year": 2004,
+    "award": "Website Design Award",
+    "event": "Greater Toronto Regional",
+    "type": 31
+  },
+  {
+    "year": 2004,
+    "award": "Website Design Award",
+    "event": "Pittsburgh Regional",
+    "type": 31
+  },
+  {
+    "year": 2003,
+    "award": "Regional Winner",
+    "event": "West Michigan Regional",
+    "type": 1
+  },
+  {
+    "year": 2003,
+    "award": "Regional Finalist",
+    "event": "Canadian Regional",
+    "type": 2
+  },
+  {
+    "year": 2002,
+    "award": "Regional Chairmans Award",
+    "event": "Canadian Regional",
+    "type": 0
+  },
+  {
+    "year": 2001,
+    "award": "Judges' Award",
+    "event": "Great Lakes Regional",
+    "type": 13
+  },
+  {
+    "year": 1998,
+    "award": "Judges' Award",
+    "event": "National Championship",
+    "type": 13
+  }
 ]
