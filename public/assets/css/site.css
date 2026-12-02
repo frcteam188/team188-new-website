@@ -190,6 +190,17 @@ a {
   color: #555;
 }
 
+/* ---------- Sponsors ---------- */
+/* Two logos per row on phones, so the list isn't a long scroll of full-width logos. */
+@media (max-width: 767px) {
+  .team .member-info h2 {
+    font-size: 16px;
+  }
+  .team .member-info span {
+    font-size: 12px;
+  }
+}
+
 /* ---------- Sponsorship package ---------- */
 .sponsorship-package {
   padding: 60px 0;

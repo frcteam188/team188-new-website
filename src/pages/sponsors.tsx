@@ -8,7 +8,7 @@ export const SponsorsPage = () => (
       <div class="container">
         <div class="row">
           {SPONSORS.map((s) => (
-            <div class="col-lg-4 col-md-6 d-flex align-items-stretch">
+            <div class="col-6 col-lg-4 d-flex align-items-stretch">
               <div class="member">
                 <div class="member-img">
                   <img src={`/assets/img/sponsors/${s.image}`} class="img-fluid" alt={`${s.name} logo`} width="416" height="418" loading="lazy" />
