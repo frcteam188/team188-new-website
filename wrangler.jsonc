@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "team188-website",
+  "main": "src/index.tsx",
+  "compatibility_date": "2026-11-01",
+  // Files in public/ (CSS, JS, images, the sponsorship PDF) are served directly; everything else goes to the Hono app.
+  "assets": {
+    "directory": "./public"
+  },
+  // Cloudflare creates the DNS records and certificates for these automatically
+  // (the team188.com zone must be on this Cloudflare account).
+  "routes": [
+    { "pattern": "team188.com", "custom_domain": true },
+    { "pattern": "www.team188.com", "custom_domain": true }
+  ],
+  // Preview URLs (https://<version-or-alias>-team188-website.<subdomain>.workers.dev) for pull requests.
+  // They need the workers.dev subdomain enabled.
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": { "enabled": true }
+}
