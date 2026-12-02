@@ -59,6 +59,13 @@ a {
   top: 10px;
 }
 
+/* The hero photo was drawn at its full 2048px size and cropped, which blew it up on most screens.
+   Scale it to fill the curved panel and keep the "188" signs in frame. */
+#hero::after {
+  background-size: cover;
+  background-position: center, 47% 30%;
+}
+
 /* Long-form copy reads at a comfortable measure. */
 .about p,
 .why-us .description,
