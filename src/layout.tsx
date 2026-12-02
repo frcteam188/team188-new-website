@@ -26,7 +26,7 @@ const Header = ({ path, hero }: { path: string; hero?: boolean }) => (
     <div class="container d-flex justify-content-between align-items-center">
       <div class="logo">
         <a href="/">
-          <img src="/assets/img/logo.png" alt="Team 188 home" class="img-fluid" width="300" height="90" />
+          <img src="/assets/img/logo.png" alt="Team 188 home" class="img-fluid" />
         </a>
       </div>
       <nav id="navbar" class="navbar" aria-label="Main">
