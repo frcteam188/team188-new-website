@@ -17,5 +17,8 @@
   // They need the workers.dev subdomain enabled.
   "workers_dev": true,
   "preview_urls": true,
+  // Per-branch Previews from Cloudflare Workers Builds (`npx wrangler preview`). Empty means
+  // previews use the same assets and settings as production.
+  "previews": {},
   "observability": { "enabled": true }
 }
