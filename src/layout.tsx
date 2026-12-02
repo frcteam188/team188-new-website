@@ -136,12 +136,10 @@ export const renderer = jsxRenderer(({ children, title, description, hero }: Pro
       <meta name="theme-color" content="#b81c1c" />
       <link rel="icon" href="/assets/img/favicon.png" />
       <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
-      <link rel="preconnect" href="https://fonts.googleapis.com" />
-      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
-      <link
-        rel="stylesheet"
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,700,700i&display=swap"
-      />
+      {/* Self-hosted fonts (npm run vendor). Preload the two files every page needs first. */}
+      <link rel="preload" href="/assets/vendor/fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="" />
+      <link rel="preload" href="/assets/vendor/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="" />
+      <link rel="stylesheet" href="/assets/vendor/fonts/fonts.css" />
       {hero && <link rel="stylesheet" href="/assets/vendor/animate.css/animate.min.css" />}
       <link rel="stylesheet" href="/assets/vendor/aos/aos.css" />
       <link rel="stylesheet" href="/assets/vendor/bootstrap/bootstrap.min.css" />
