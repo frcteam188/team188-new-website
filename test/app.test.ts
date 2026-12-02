@@ -22,6 +22,13 @@ describe('pages', () => {
     expect(html).toMatch(/<a[^>]*href="\/awards"[^>]*aria-current="page"/)
   })
 
+  it('preloads self-hosted fonts instead of Google Fonts', async () => {
+    const html = await (await get('/')).text()
+    expect(html).toContain('href="/assets/vendor/fonts/fonts.css"')
+    expect(html).toMatch(/rel="preload" href="\/assets\/vendor\/fonts\/roboto-latin-wght-normal\.woff2" as="font"/)
+    expect(html).not.toContain('fonts.googleapis.com')
+  })
+
   it('renders a 404 page for unknown paths', async () => {
     const res = await get('/nope')
     expect(res.status).toBe(404)
