@@ -1,0 +1,53 @@
+name: Update awards and events
+
+# Pulls Team 188's awards and current-season events from The Blue Alliance
+# and opens (or updates) a pull request when anything changed.
+# Requires a repository secret TBA_KEY (read key from https://www.thebluealliance.com/account).
+
+on:
+  schedule:
+    - cron: '0 12 * * 1' # Mondays 12:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-tba
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Fetch from The Blue Alliance
+        run: npm run fetch-tba
+        env:
+          TBA_KEY: ${{ secrets.TBA_KEY }}
+
+      - name: Check the site still builds
+        run: |
+          npm run typecheck
+          npm test
+
+      - uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        with:
+          branch: automation/update-tba
+          delete-branch: true
+          add-paths: src/data/*.json
+          commit-message: Update awards and events from The Blue Alliance
+          title: Update awards and events from The Blue Alliance
+          body: |
+            Automated refresh of `src/data/awards.json` and `src/data/events.json` from [The Blue Alliance](https://www.thebluealliance.com/team/188).
+
+            Check the Achievements and Events pages in the preview before merging.
