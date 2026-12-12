@@ -22,6 +22,13 @@ describe('pages', () => {
     expect(html).toMatch(/<a[^>]*href="\/awards"[^>]*aria-current="page"/)
   })
 
+  it('preloads self-hosted fonts instead of Google Fonts', async () => {
+    const html = await (await get('/')).text()
+    expect(html).toContain('href="/assets/vendor/fonts/fonts.css"')
+    expect(html).toMatch(/rel="preload" href="\/assets\/vendor\/fonts\/roboto-latin-wght-normal\.woff2" as="font"/)
+    expect(html).not.toContain('fonts.googleapis.com')
+  })
+
   it('renders a 404 page for unknown paths', async () => {
     const res = await get('/nope')
     expect(res.status).toBe(404)
@@ -63,4 +70,35 @@ describe('redirects', () => {
       expect(res.headers.get('location')).toBe(to)
     })
   }
+})
+
+describe('brand sheet', () => {
+  it('serves the brand sheet at the root of brand.team188.com', async () => {
+    const res = await get('/', 'brand.team188.com')
+    expect(res.status).toBe(200)
+    const html = await res.text()
+    expect(html.startsWith('<!DOCTYPE html>')).toBe(true)
+    expect(html.match(/<h1[\s>]/g)?.length).toBe(1)
+    expect(html).toContain('href="/brand/team188-logos.zip"')
+    expect(html).toContain('#B81C1C')
+    expect(html).not.toContain('/assets/css/style.css')
+  })
+
+  it('sends other paths on the brand host to the main site', async () => {
+    const res = await get('/about?x=1', 'brand.team188.com')
+    expect(res.status).toBe(301)
+    expect(res.headers.get('location')).toBe('https://team188.com/about?x=1')
+  })
+
+  it('redirects team188.com/brand to the brand host', async () => {
+    const res = await get('/brand')
+    expect(res.status).toBe(301)
+    expect(res.headers.get('location')).toBe('https://brand.team188.com/')
+  })
+
+  it('shows the sheet at /brand on preview hosts', async () => {
+    const res = await get('/brand', 'team188-website.example.workers.dev')
+    expect(res.status).toBe(200)
+    expect(await res.text()).toContain('The Team 188 brand')
+  })
 })

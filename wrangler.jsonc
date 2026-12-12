@@ -11,11 +11,15 @@
   // (the team188.com zone must be on this Cloudflare account).
   "routes": [
     { "pattern": "team188.com", "custom_domain": true },
-    { "pattern": "www.team188.com", "custom_domain": true }
+    { "pattern": "www.team188.com", "custom_domain": true },
+    { "pattern": "brand.team188.com", "custom_domain": true }
   ],
   // Preview URLs (https://<version-or-alias>-team188-website.<subdomain>.workers.dev) for pull requests.
   // They need the workers.dev subdomain enabled.
   "workers_dev": true,
   "preview_urls": true,
+  // Per-branch Previews from Cloudflare Workers Builds (`npx wrangler preview`). Empty means
+  // previews use the same assets and settings as production.
+  "previews": {},
   "observability": { "enabled": true }
 }
