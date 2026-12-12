@@ -83,7 +83,7 @@ export const BRAND = {
   host: 'brand.team188.com',
   zip: { href: '/brand/team188-logos.zip', size: '160 KB' },
   colours: [
-    { name: 'Blizzard red', hex: '#BC1C1C', rgb: '188 28 28', use: 'The logo, and the one thing you want people to act on.' },
+    { name: 'Blizzard red', hex: '#B81C1C', rgb: '184 28 28', use: 'The logo, and the one thing you want people to act on.' },
     { name: 'Grey', hex: '#6B6B6B', rgb: '107 107 107', use: 'Captions and secondary text. Passes contrast on white.' },
     { name: 'Light grey', hex: '#E6E6E6', rgb: '230 230 230', use: 'Backgrounds, panels and dividing lines. Never for text.' },
     { name: 'White', hex: '#FFFFFF', rgb: '255 255 255', use: 'The page, and the logo whenever it sits on red or a dark photo.' },

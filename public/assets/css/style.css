@@ -71,7 +71,7 @@ h6,
   transition: all 0.5s;
   z-index: 997;
   transition: all 0.5s;
-  background: #bc1c1c;
+  background: #b81c1c;
 }
 
 #header.header-transparent {
@@ -79,7 +79,7 @@ h6,
 }
 
 #header.header-scrolled {
-  background: #bc1c1c;
+  background: #b81c1c;
   height: 60px;
 }
 
@@ -280,13 +280,13 @@ h6,
 .navbar-mobile a:focus {
   padding: 10px 20px;
   font-size: 15px;
-  color: #bc1c1c;
+  color: #b81c1c;
 }
 
 .navbar-mobile a:hover,
 .navbar-mobile .active,
 .navbar-mobile li:hover>a {
-  color: #bc1c1c;
+  color: #b81c1c;
 }
 
 .navbar-mobile .getstarted,
@@ -321,7 +321,7 @@ h6,
 .navbar-mobile .dropdown ul a:hover,
 .navbar-mobile .dropdown ul .active:hover,
 .navbar-mobile .dropdown ul li:hover>a {
-  color: #bc1c1c;
+  color: #b81c1c;
 }
 
 .navbar-mobile .dropdown>.dropdown-active {
@@ -358,7 +358,7 @@ h6,
   top: 0;
   width: 130%;
   height: 96%;
-  background: #bc1c1c;
+  background: #b81c1c;
   opacity: 0.3;
   z-index: 0;
   border-radius: 0 0 50% 50%;
@@ -767,7 +767,7 @@ section {
 }
 
 .why-us .icon-box:hover .icon {
-  background: #bc1c1c;
+  background: #b81c1c;
 }
 
 .why-us .icon-box:hover .icon i {
@@ -788,7 +788,7 @@ section {
 }
 
 .why-us .icon-box .title a:hover {
-  color: #bc1c1c;
+  color: #b81c1c;
 }
 
 .why-us .icon-box .description {
@@ -809,7 +809,7 @@ section {
 .why-us .play-btn {
   width: 94px;
   height: 94px;
-  background: radial-gradient(#bc1c1c 50%, rgba(104, 164, 196, 0.4) 52%);
+  background: radial-gradient(#b81c1c 50%, rgba(104, 164, 196, 0.4) 52%);
   border-radius: 50%;
   display: block;
   position: absolute;
@@ -857,7 +857,7 @@ section {
 }
 
 .why-us .play-btn:hover::after {
-  border-left: 15px solid #bc1c1c;
+  border-left: 15px solid #b81c1c;
   transform: scale(20);
 }
 
@@ -1531,7 +1531,7 @@ section {
 }
 
 .btn-danger {
-  background-color: rgb(188, 28, 28); ;
+  background-color: rgb(184, 28, 28); ;
   display: table;
   margin-left: auto;
   margin-right: auto;
@@ -2253,7 +2253,7 @@ section {
 }*/
 
 #footer .footer-top {
-  background: #bc1c1c;
+  background: #b81c1c;
   border-top: 1px solid #710101;
   border-bottom: 1px solid #710101;
   padding: 60px 0 30px 0;
