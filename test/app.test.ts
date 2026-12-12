@@ -80,7 +80,7 @@ describe('brand sheet', () => {
     expect(html.startsWith('<!DOCTYPE html>')).toBe(true)
     expect(html.match(/<h1[\s>]/g)?.length).toBe(1)
     expect(html).toContain('href="/brand/team188-logos.zip"')
-    expect(html).toContain('#B81C1C')
+    expect(html).toContain('#BC1C1C')
     expect(html).not.toContain('/assets/css/style.css')
   })
 

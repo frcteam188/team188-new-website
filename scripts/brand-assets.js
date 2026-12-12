@@ -9,7 +9,7 @@ import { execFileSync } from 'node:child_process'
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import sharp from 'sharp'
 
-const RED = '#b81c1c'
+const RED = '#bc1c1c'
 const WHITE = '#ffffff'
 
 /** File name suffix -> fills for [leaf, TEAM, 188]. */

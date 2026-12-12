@@ -133,7 +133,7 @@ export const renderer = jsxRenderer(({ children, title, description, hero }: Pro
       <meta property="og:title" content={title ?? SITE_NAME} />
       <meta property="og:description" content={description ?? DEFAULT_DESCRIPTION} />
       <meta property="og:image" content="https://team188.com/assets/img/home.jpg" />
-      <meta name="theme-color" content="#b81c1c" />
+      <meta name="theme-color" content="#bc1c1c" />
       <link rel="icon" href="/assets/img/favicon.png" />
       <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
       {/* Self-hosted fonts (npm run vendor). Preload the two files every page needs first. */}

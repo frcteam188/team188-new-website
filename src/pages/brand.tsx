@@ -45,7 +45,7 @@ export const BrandPage = () => (
       <meta property="og:title" content={TITLE} />
       <meta property="og:description" content={DESCRIPTION} />
       <meta property="og:image" content={`https://${BRAND.host}/brand/team188-logo-red.png`} />
-      <meta name="theme-color" content="#b81c1c" />
+      <meta name="theme-color" content="#bc1c1c" />
       <link rel="icon" href="/assets/img/favicon.png" />
       <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
       <link rel="preload" href="/assets/vendor/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="" />
@@ -114,7 +114,7 @@ export const BrandPage = () => (
             <h2 id="colours-title">Colours</h2>
             <p>
               Blizzard red and white, with two greys for the quiet parts. There is no black in the brand. Red is for the
-              logo and for one thing per page; let white do most of the work. White text on Blizzard red has a contrast ratio of 6.5 to 1, so it is readable
+              logo and for one thing per page; let white do most of the work. White text on Blizzard red has a contrast ratio of 6.3 to 1, so it is readable
               at any size.
             </p>
           </div>

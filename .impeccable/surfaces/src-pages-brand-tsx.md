@@ -13,7 +13,7 @@ Mode: Read. Audience: sponsors placing the logo, students making shirts, banners
 
 THESIS: The brand fits on one sheet: logo, colours, downloads, rules. Refuses the multi-page brand-manual with a contents rail.
 
-OWN-WORLD: Flat Blizzard red #B81C1C owns half the first screen edge to edge; white and two greys do the rest; no black in the brand (near-black only for running text). Montserrat (the wordmark's face) for headings, Open Sans for reading. Square edges, hairline rgb(0 0 0/.12) rules, no cards or shadows.
+OWN-WORLD: Flat Blizzard red #BC1C1C owns half the first screen edge to edge; white and two greys do the rest; no black in the brand (near-black only for running text). Montserrat (the wordmark's face) for headings, Open Sans for reading. Square edges, hairline rgb(0 0 0/.12) rules, no cards or shadows.
 
 STORY: The visitor sees the mark, understands it is the official source, downloads the file they need, copies the hex, and checks clear space and misuse before using it.
 
