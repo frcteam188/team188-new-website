@@ -77,3 +77,21 @@ export type TbaEvent = {
 }
 
 export const events = eventsData as { season: number | null; events: TbaEvent[] }
+
+/** brand.team188.com: the brand colours and logo files. Logo files are built by npm run brand. */
+export const BRAND = {
+  host: 'brand.team188.com',
+  zip: { href: '/brand/team188-logos.zip', size: '160 KB' },
+  colours: [
+    { name: 'Blizzard red', hex: '#B81C1C', rgb: '184 28 28', use: 'The logo, and the one thing you want people to act on.' },
+    { name: 'Grey', hex: '#6B6B6B', rgb: '107 107 107', use: 'Captions and secondary text. Passes contrast on white.' },
+    { name: 'Light grey', hex: '#E6E6E6', rgb: '230 230 230', use: 'Backgrounds, panels and dividing lines. Never for text.' },
+    { name: 'White', hex: '#FFFFFF', rgb: '255 255 255', use: 'The page, and the logo whenever it sits on red or a dark photo.' },
+  ],
+  logos: [
+    { file: 'team188-logo-red', name: 'Logo, full colour', use: 'The default: Blizzard red on white or light grey.', ground: 'light' },
+    { file: 'team188-logo-white', name: 'Logo, white', use: 'On Blizzard red or a dark photo.', ground: 'red' },
+    { file: 'team188-leaf-red', name: 'Leaf, red', use: 'Small spaces: avatars, robot panels, favicons.', ground: 'light' },
+    { file: 'team188-leaf-white', name: 'Leaf, white', use: 'The leaf on Blizzard red or a dark ground.', ground: 'red' },
+  ],
+} as const

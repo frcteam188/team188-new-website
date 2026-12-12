@@ -3,3 +3,6 @@ node_modules
 .dev.vars
 *.log
 .DS_Store
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/review/
