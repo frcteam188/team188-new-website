@@ -3,20 +3,18 @@
 //
 // brand/logo.svg: the full lockup, three paths in order: the leaf mark, the word TEAM, the number 188.
 // brand/leaf.svg: the leaf mark on its own.
-// Both masters are in full colour; every other version is a recolouring of them.
+// Both masters are in full colour, which for Team 188 is all Blizzard red; the white version is a recolouring.
+// Red and white are the only logo colours: there is no black version.
 import { execFileSync } from 'node:child_process'
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import sharp from 'sharp'
 
 const RED = '#b81c1c'
-const INK = '#141414'
 const WHITE = '#ffffff'
 
 /** File name suffix -> fills for [leaf, TEAM, 188]. */
 const VERSIONS = {
-  colour: [RED, INK, RED],
   red: [RED, RED, RED],
-  black: [INK, INK, INK],
   white: [WHITE, WHITE, WHITE],
 }
 const PNG_WIDTH = { logo: 2400, leaf: 1200 }
@@ -30,8 +28,6 @@ const files = []
 for (const name of ['logo', 'leaf']) {
   const master = readFileSync(new URL(`${name}.svg`, src), 'utf8')
   for (const [version, fills] of Object.entries(VERSIONS)) {
-    // The leaf master has one path, so it takes only the first fill; colour and red are the same leaf.
-    if (name === 'leaf' && version === 'colour') continue
     let i = 0
     const svg = master.replace(/fill="#[0-9a-f]{6}"/gi, () => `fill="${fills[i++]}"`)
     const base = `team188-${name}-${version}`

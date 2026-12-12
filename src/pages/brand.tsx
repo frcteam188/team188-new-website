@@ -44,7 +44,7 @@ export const BrandPage = () => (
       <link rel="canonical" href={`https://${BRAND.host}/`} />
       <meta property="og:title" content={TITLE} />
       <meta property="og:description" content={DESCRIPTION} />
-      <meta property="og:image" content={`https://${BRAND.host}/brand/team188-logo-colour.png`} />
+      <meta property="og:image" content={`https://${BRAND.host}/brand/team188-logo-red.png`} />
       <meta name="theme-color" content="#b81c1c" />
       <link rel="icon" href="/assets/img/favicon.png" />
       <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
@@ -113,8 +113,8 @@ export const BrandPage = () => (
           <div class="head">
             <h2 id="colours-title">Colours</h2>
             <p>
-              Red, white and ink, with two greys for the quiet parts. Red is for the leaf and for one thing per page; let
-              white do most of the work. White text on Blizzard red has a contrast ratio of 6.5 to 1, so it is readable
+              Blizzard red and white, with two greys for the quiet parts. There is no black in the brand. Red is for the
+              logo and for one thing per page; let white do most of the work. White text on Blizzard red has a contrast ratio of 6.5 to 1, so it is readable
               at any size.
             </p>
           </div>
@@ -160,7 +160,7 @@ export const BrandPage = () => (
           <div class="rules">
             <figure class="rule">
               <div class="space-demo">
-                <img src="/brand/team188-logo-colour.svg" alt="" />
+                <img src="/brand/team188-logo-red.svg" alt="" />
               </div>
               <figcaption>
                 <h3>Give it room</h3>
@@ -172,7 +172,7 @@ export const BrandPage = () => (
             </figure>
             <figure class="rule">
               <div class="size-demo">
-                <img class="min-logo" src="/brand/team188-logo-colour.svg" alt="" />
+                <img class="min-logo" src="/brand/team188-logo-red.svg" alt="" />
                 <img class="min-leaf" src="/brand/team188-leaf-red.svg" alt="" />
               </div>
               <figcaption>
@@ -189,14 +189,14 @@ export const BrandPage = () => (
                   <img src="/brand/team188-logo-white.svg" alt="" />
                 </span>
                 <span class="g-white">
-                  <img src="/brand/team188-logo-colour.svg" alt="" />
+                  <img src="/brand/team188-logo-red.svg" alt="" />
                 </span>
               </div>
               <figcaption>
                 <h3>Pick the right version</h3>
                 <p>
-                  Full colour on white or light grey, white on red or anything dark. On a busy photo, put the logo
-                  on a solid panel first.
+                  Red on white or light grey, white on red or anything dark. On a busy photo, put the logo on a
+                  solid panel first.
                 </p>
               </figcaption>
             </figure>
@@ -205,7 +205,7 @@ export const BrandPage = () => (
                 {MISUSE.map((m) => (
                   <li>
                     <span class={`bad ${m.cls}`}>
-                      <img src="/brand/team188-logo-colour.svg" alt="" />
+                      <img src="/brand/team188-logo-red.svg" alt="" />
                     </span>
                     {m.text}
                   </li>
@@ -213,7 +213,7 @@ export const BrandPage = () => (
               </ul>
               <figcaption>
                 <h3>Use it as it is</h3>
-                <p>Never redraw, rearrange or retype the logo. If a file you need is missing, ask us for it.</p>
+                <p>Never redraw, rearrange, retype or recolour the logo. If a file you need is missing, ask us for it.</p>
               </figcaption>
             </figure>
           </div>
