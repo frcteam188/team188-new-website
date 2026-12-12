@@ -18,9 +18,9 @@ for (const [from, to] of Object.entries(files)) {
   console.log(`vendor/${to}`)
 }
 
-// Self-hosted fonts: Open Sans and Roboto as variable fonts (one file covers every weight), Latin
+// Self-hosted fonts: Open Sans, Roboto and Montserrat (the logo's lettering, used on the brand page) as variable fonts (one file covers every weight), Latin
 // subsets only. The @font-face rules keep the plain family names the site's CSS already uses.
-const fonts = { 'open-sans': 'Open Sans', roboto: 'Roboto' }
+const fonts = { 'open-sans': 'Open Sans', roboto: 'Roboto', montserrat: 'Montserrat' }
 const SUBSETS = ['latin', 'latin-ext']
 const fontsOut = new URL('fonts/', out)
 mkdirSync(fontsOut, { recursive: true })

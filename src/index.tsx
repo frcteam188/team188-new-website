@@ -1,7 +1,9 @@
-import { Hono } from 'hono'
+import { Hono, type Context } from 'hono'
+import { BRAND } from './content'
 import { renderer } from './layout'
 import { AboutPage } from './pages/about'
 import { AwardsPage } from './pages/awards'
+import { BrandPage } from './pages/brand'
 import { ContactPage } from './pages/contact'
 import { HomePage } from './pages/home'
 import { NotFoundPage } from './pages/not-found'
@@ -31,6 +33,23 @@ app.use('*', async (c, next) => {
   if (url.hostname === `www.${CANONICAL_HOST}`) {
     url.hostname = CANONICAL_HOST
     return c.redirect(url.toString(), 301)
+  }
+  await next()
+})
+
+// brand.team188.com serves the brand sheet at its root and sends every other path to the main site.
+// team188.com/brand points there too; other hosts (local dev, preview URLs) show the sheet at /brand.
+const brandPage = (c: Context) => c.html('<!DOCTYPE html>' + (<BrandPage />).toString())
+
+app.use('*', async (c, next) => {
+  const url = new URL(c.req.url)
+  if (url.hostname === BRAND.host) {
+    if (url.pathname === '/') return brandPage(c)
+    return c.redirect(`https://${CANONICAL_HOST}${url.pathname}${url.search}`, 301)
+  }
+  if (url.pathname === '/brand') {
+    if (url.hostname === CANONICAL_HOST) return c.redirect(`https://${BRAND.host}/`, 301)
+    return brandPage(c)
   }
   await next()
 })

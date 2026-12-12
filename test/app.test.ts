@@ -71,3 +71,34 @@ describe('redirects', () => {
     })
   }
 })
+
+describe('brand sheet', () => {
+  it('serves the brand sheet at the root of brand.team188.com', async () => {
+    const res = await get('/', 'brand.team188.com')
+    expect(res.status).toBe(200)
+    const html = await res.text()
+    expect(html.startsWith('<!DOCTYPE html>')).toBe(true)
+    expect(html.match(/<h1[\s>]/g)?.length).toBe(1)
+    expect(html).toContain('href="/brand/team188-logos.zip"')
+    expect(html).toContain('#B81C1C')
+    expect(html).not.toContain('/assets/css/style.css')
+  })
+
+  it('sends other paths on the brand host to the main site', async () => {
+    const res = await get('/about?x=1', 'brand.team188.com')
+    expect(res.status).toBe(301)
+    expect(res.headers.get('location')).toBe('https://team188.com/about?x=1')
+  })
+
+  it('redirects team188.com/brand to the brand host', async () => {
+    const res = await get('/brand')
+    expect(res.status).toBe(301)
+    expect(res.headers.get('location')).toBe('https://brand.team188.com/')
+  })
+
+  it('shows the sheet at /brand on preview hosts', async () => {
+    const res = await get('/brand', 'team188-website.example.workers.dev')
+    expect(res.status).toBe(200)
+    expect(await res.text()).toContain('The Team 188 brand')
+  })
+})
