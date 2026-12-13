@@ -53,8 +53,8 @@ export const ConductListPage = () => (
     <section class="conduct">
       <div class="container">
         <p class="conduct-intro">
-          Every mentor, and every member with their parent or guardian, signs the full code that applies to them. Please don’t share these
-          files outside the team.
+          These are review copies: nothing has been signed yet. Once the codes are final, every mentor, and every member with their parent or
+          guardian, will sign the one that applies to them. Please don’t share these files outside the team.
         </p>
         {CONDUCT_GROUPS.map((group) => (
           <div class="conduct-group">

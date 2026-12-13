@@ -15,16 +15,16 @@ export type ConductGroup = { heading: string; blurb: string; docs: ConductDoc[] 
 
 export const CONDUCT_GROUPS: ConductGroup[] = [
   {
-    heading: 'Adopted codes',
-    blurb: 'The official, signed versions currently in effect.',
+    heading: 'Review copies',
+    blurb: 'Rev. 1 of both codes, edited for wording and ready for review. Nothing has been signed yet.',
     docs: [
-      { file: 'mentor-code-of-conduct-rev1.pdf', title: 'Mentor Code of Conduct', note: 'Rev. 1 · full document with commitment page' },
-      { file: 'member-code-of-conduct-rev1.pdf', title: 'Member Code of Conduct', note: 'Rev. 1 · full document with acknowledgement page' },
+      { file: 'mentor-code-of-conduct-rev1.pdf', title: 'Mentor Code of Conduct', note: 'Rev. 1 · review copy' },
+      { file: 'member-code-of-conduct-rev1.pdf', title: 'Member Code of Conduct', note: 'Rev. 1 · review copy' },
     ],
   },
   {
     heading: 'Quick references',
-    blurb: 'One-page summaries for the room and for new members. The full codes are the official versions.',
+    blurb: 'One-page summaries of Rev. 1 for the room and for new members. The full codes are the official text.',
     docs: [
       { file: 'mentor-code-of-conduct-quick-reference.pdf', title: 'Mentor quick reference', note: 'One page · Rev. 1' },
       { file: 'member-code-of-conduct-quick-reference.pdf', title: 'Member quick reference', note: 'One page · Rev. 1' },
@@ -32,7 +32,7 @@ export const CONDUCT_GROUPS: ConductGroup[] = [
   },
   {
     heading: 'Drafts for vote',
-    blurb: 'Proposed Rev. 1.1 wording. Not in effect until adopted under the amendment process.',
+    blurb: 'Further changes proposed on top of Rev. 1, each marked for discussion and a vote.',
     docs: [
       { file: 'mentor-code-of-conduct-rev1.1-draft.pdf', title: 'Mentor Code of Conduct', note: 'Rev. 1.1 draft · proposed changes marked' },
       { file: 'member-code-of-conduct-rev1.1-draft.pdf', title: 'Member Code of Conduct', note: 'Rev. 1.1 draft · proposed changes marked' },
