@@ -6,3 +6,6 @@ node_modules
 .impeccable/mocks/
 .impeccable/questions/
 .impeccable/review/
+
+# Codes of conduct: sources and PDFs are private (served from R2 behind a password); never commit them.
+conduct/

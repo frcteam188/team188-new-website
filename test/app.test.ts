@@ -102,3 +102,85 @@ describe('brand sheet', () => {
     expect(await res.text()).toContain('The Team 188 brand')
   })
 })
+
+describe('codes of conduct', () => {
+  const PASSWORD = 'blizzard-test'
+  const bucket = {
+    get: async (key: string) => (key === 'mentor-code-of-conduct-rev1.pdf' ? { body: '%PDF-test' } : null),
+  } as unknown as R2Bucket
+  const env = { CONDUCT_PASSWORD: PASSWORD, CONDUCT: bucket }
+  const req = (path: string, init: RequestInit = {}, e: object = env) => app.request(`https://team188.com${path}`, init, e)
+  const login = (password: string) =>
+    req('/conduct', { method: 'POST', body: new URLSearchParams({ password }), headers: { 'Content-Type': 'application/x-www-form-urlencoded' } })
+  const sessionCookie = async () => (await login(PASSWORD)).headers.get('Set-Cookie')!.split(';')[0]
+
+  it('shows the password form and keeps the page out of search', async () => {
+    const res = await req('/conduct')
+    expect(res.status).toBe(200)
+    expect(res.headers.get('X-Robots-Tag')).toBe('noindex, nofollow')
+    expect(res.headers.get('Cache-Control')).toBe('private, no-store')
+    const html = await res.text()
+    expect(html).toContain('name="password"')
+    expect(html).toContain('<meta name="robots" content="noindex, nofollow"/>')
+    expect(html).not.toContain('/conduct/mentor-code-of-conduct-rev1.pdf')
+  })
+
+  it('rejects a wrong password without setting a cookie', async () => {
+    const res = await login('nope')
+    expect(res.status).toBe(401)
+    expect(res.headers.get('Set-Cookie')).toBeNull()
+    expect(await res.text()).toContain('role="alert"')
+  })
+
+  it('signs in with the right password and lists the documents', async () => {
+    const res = await login(PASSWORD)
+    expect(res.status).toBe(303)
+    const cookie = res.headers.get('Set-Cookie')!
+    expect(cookie).toMatch(/HttpOnly/)
+    expect(cookie).toMatch(/Secure/)
+    expect(cookie).toMatch(/Path=\/conduct/)
+    const html = await (await req('/conduct', { headers: { Cookie: cookie.split(';')[0] } })).text()
+    expect(html).toContain('/conduct/mentor-code-of-conduct-rev1.pdf')
+    expect(html).toContain('/conduct/member-code-of-conduct-rev1.1-draft.pdf')
+  })
+
+  it('serves a PDF only with a valid session', async () => {
+    const anon = await req('/conduct/mentor-code-of-conduct-rev1.pdf')
+    expect(anon.status).toBe(303)
+    expect(anon.headers.get('Location')).toBe('/conduct')
+
+    const forged = await req('/conduct/mentor-code-of-conduct-rev1.pdf', { headers: { Cookie: 'conduct_session=99999999999999.deadbeef' } })
+    expect(forged.status).toBe(303)
+
+    const res = await req('/conduct/mentor-code-of-conduct-rev1.pdf', { headers: { Cookie: await sessionCookie() } })
+    expect(res.status).toBe(200)
+    expect(res.headers.get('Content-Type')).toBe('application/pdf')
+    expect(res.headers.get('Cache-Control')).toBe('private, no-store')
+    expect(await res.text()).toBe('%PDF-test')
+  })
+
+  it('ends sessions when the password changes', async () => {
+    const cookie = await sessionCookie()
+    const res = await req('/conduct/mentor-code-of-conduct-rev1.pdf', { headers: { Cookie: cookie } }, { ...env, CONDUCT_PASSWORD: 'rotated' })
+    expect(res.status).toBe(303)
+  })
+
+  it('only serves files on the list', async () => {
+    const res = await req('/conduct/secret.pdf', { headers: { Cookie: await sessionCookie() } })
+    expect(res.status).toBe(404)
+  })
+
+  it('says the documents are unavailable when no password is configured', async () => {
+    const res = await req('/conduct', {}, {})
+    expect(res.status).toBe(200)
+    const html = await res.text()
+    expect(html).toContain('aren’t available')
+    expect(html).not.toContain('name="password"')
+  })
+
+  it('signs out by clearing the cookie', async () => {
+    const res = await req('/conduct/sign-out', { method: 'POST', headers: { Cookie: await sessionCookie() } })
+    expect(res.status).toBe(303)
+    expect(res.headers.get('Set-Cookie')).toMatch(/conduct_session=;.*Max-Age=0/)
+  })
+})

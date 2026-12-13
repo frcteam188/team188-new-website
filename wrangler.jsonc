@@ -21,5 +21,8 @@
   // Per-branch Previews from Cloudflare Workers Builds (`npx wrangler preview`). Empty means
   // previews use the same assets and settings as production.
   "previews": {},
+  // Private bucket for the Codes of Conduct PDFs served at /conduct (npm run conduct:upload).
+  // The password is a secret: npx wrangler secret put CONDUCT_PASSWORD
+  "r2_buckets": [{ "binding": "CONDUCT", "bucket_name": "team188-conduct" }],
   "observability": { "enabled": true }
 }

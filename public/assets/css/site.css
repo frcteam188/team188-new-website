@@ -238,3 +238,102 @@ a {
     transform: none !important;
   }
 }
+
+/* Codes of Conduct (/conduct): password gate and document list. */
+.conduct {
+  padding: 48px 0 64px;
+}
+.conduct .h4 {
+  font-weight: 700;
+  color: #222;
+}
+.conduct-lock {
+  max-width: 34rem;
+}
+.conduct-lock p {
+  color: #444;
+}
+.conduct-form label {
+  display: block;
+  font-weight: 600;
+  margin: 20px 0 6px;
+}
+.conduct-field {
+  display: flex;
+  gap: 10px;
+}
+.conduct-field .form-control {
+  flex: 1;
+  min-height: 44px;
+  border-radius: 0;
+}
+.conduct-field .form-control:focus {
+  border-color: var(--team-red);
+  box-shadow: 0 0 0 3px rgb(184 28 28 / 0.18);
+}
+.conduct-field .form-control[aria-invalid='true'] {
+  border-color: var(--team-red);
+}
+.conduct-field .btn {
+  min-height: 44px;
+  padding-inline: 22px;
+  border-radius: 0;
+}
+.conduct-error {
+  margin-top: 10px;
+  color: var(--team-red) !important;
+  font-weight: 600;
+}
+.conduct-intro {
+  max-width: 44rem;
+  color: #444;
+  margin-bottom: 8px;
+}
+.conduct-group {
+  margin-top: 36px;
+  padding-top: 16px;
+  border-top: 2px solid var(--team-red);
+}
+.conduct-blurb {
+  color: #6b6b6b;
+  margin-bottom: 12px;
+}
+.conduct-docs {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+  gap: 0 32px;
+}
+.conduct-docs a {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--rule);
+  color: inherit;
+  text-decoration: none;
+}
+.conduct-docs a:hover strong {
+  color: var(--team-red);
+  text-decoration: underline;
+}
+.conduct-docs .bi {
+  font-size: 1.6rem;
+  color: var(--team-red);
+}
+.conduct-docs strong {
+  display: block;
+  font-weight: 600;
+}
+.conduct-docs small {
+  color: #6b6b6b;
+}
+.conduct-signout {
+  margin-top: 32px;
+}
+.conduct-signout .btn-link {
+  padding: 0;
+  color: var(--team-red);
+}

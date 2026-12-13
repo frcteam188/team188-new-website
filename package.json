@@ -11,7 +11,9 @@
     "fetch-tba": "node scripts/fetch-tba.js",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "brand": "node scripts/brand-assets.js"
+    "brand": "node scripts/brand-assets.js",
+    "conduct:pdfs": "node scripts/conduct-pdfs.js",
+    "conduct:upload": "node scripts/conduct-pdfs.js upload"
   },
   "engines": {
     "node": ">=22.12"
@@ -32,6 +34,7 @@
     "aos": "^2.3.4",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
+    "marked": "^15.0.12",
     "sharp": "^0.35.5",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
