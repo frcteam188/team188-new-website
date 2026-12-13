@@ -59,7 +59,9 @@ function page(meta, body) {
   html = html
     .replace(/<blockquote>\s*<p><strong>Proposed change/g, '<blockquote class="proposal"><p><strong>Proposed change')
     .replace(/<blockquote>\s*<p><strong>How to read this draft/g, '<blockquote class="note"><p><strong>How to read this draft')
-  const draft = meta.draft === 'true'
+    // A paragraph that is only a bold label ("Members shall:") introduces the list after it.
+    .replace(/<p>(<strong>[^<]*<\/strong>)<\/p>/g, '<p class="label">$1</p>')
+  const tag = meta.tag ?? (meta.draft === 'true' ? 'DRAFT FOR VOTE' : '')
   return `<!doctype html>
 <html lang="en-CA">
 <head>
@@ -76,7 +78,7 @@ function page(meta, body) {
   @page {
     size: letter;
     margin: 0.8in 0.85in 0.85in;
-    @bottom-left { content: "Team 188 · ${escape(meta.title)} · ${escape(meta.revision)}"; font: 600 7.5pt 'Montserrat', sans-serif; color: #6b6b6b; }
+    @bottom-left { content: "Team 188 · ${escape(meta.title)} · ${escape(meta.revision)}${meta.tag ? ` · ${escape(meta.tag.toLowerCase().replace(/^./, (c) => c.toUpperCase()))}` : ''}"; font: 600 7.5pt 'Montserrat', sans-serif; color: #6b6b6b; }
     @bottom-right { content: counter(page) " / " counter(pages); font: 600 7.5pt 'Montserrat', sans-serif; color: #6b6b6b; }
   }
 
@@ -111,7 +113,7 @@ function page(meta, body) {
   p, ul, ol, dl { margin: 0 0 0.09in; }
   p, li { text-wrap: pretty; orphans: 2; widows: 2; }
   /* A lead-in label such as "Members shall:" stays on the same page as its list. */
-  p:has(> strong:only-child) { break-after: avoid; }
+  p.label { break-after: avoid; }
   ul { break-before: avoid; }
   ul { padding-left: 0; list-style: none; }
   li { position: relative; padding-left: 0.18in; }
@@ -147,7 +149,7 @@ function page(meta, body) {
   <img src="../../public/brand/team188-leaf-white.svg" alt="Team 188 maple leaf">
   <div>
     <h1>${escape(meta.title)}</h1>
-    <p>Team 188 Blizzard · ${escape(meta.revision.replace(/ draft$/, ''))}${draft ? '<span class="tag">DRAFT FOR VOTE</span>' : ''}</p>
+    <p>Team 188 Blizzard · ${escape(meta.revision.replace(/ draft$/, ''))}${tag ? `<span class="tag">${escape(tag)}</span>` : ''}</p>
   </div>
 </header>
 ${html}
