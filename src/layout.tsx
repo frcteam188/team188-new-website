@@ -7,6 +7,8 @@ type PageProps = {
   description?: string
   /** Home page only: transparent header over the hero, plus animate.css. */
   hero?: boolean
+  /** Keep the page out of search engines (the password-protected Codes of Conduct). */
+  noindex?: boolean
 }
 
 declare module 'hono' {
@@ -123,13 +125,14 @@ const Footer = () => (
   </footer>
 )
 
-export const renderer = jsxRenderer(({ children, title, description, hero }: PropsWithChildren<PageProps>, c) => (
+export const renderer = jsxRenderer(({ children, title, description, hero, noindex }: PropsWithChildren<PageProps>, c) => (
   <html lang="en">
     <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
       <title>{title ? `${title} | ${SITE_NAME}` : SITE_NAME}</title>
       <meta name="description" content={description ?? DEFAULT_DESCRIPTION} />
+      {noindex && <meta name="robots" content="noindex, nofollow" />}
       <meta property="og:title" content={title ?? SITE_NAME} />
       <meta property="og:description" content={description ?? DEFAULT_DESCRIPTION} />
       <meta property="og:image" content="https://team188.com/assets/img/home.jpg" />
