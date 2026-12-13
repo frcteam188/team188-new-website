@@ -16,10 +16,10 @@ export type ConductGroup = { heading: string; blurb: string; docs: ConductDoc[] 
 export const CONDUCT_GROUPS: ConductGroup[] = [
   {
     heading: 'Adopted codes',
-    blurb: 'The official, signed versions currently in effect.',
+    blurb: 'The codes currently in effect, with editorial corrections. The rules are the same as the signed Rev. 1.',
     docs: [
-      { file: 'mentor-code-of-conduct-rev1.pdf', title: 'Mentor Code of Conduct', note: 'Rev. 1 · full document with commitment page' },
-      { file: 'member-code-of-conduct-rev1.pdf', title: 'Member Code of Conduct', note: 'Rev. 1 · full document with acknowledgement page' },
+      { file: 'mentor-code-of-conduct-rev1.pdf', title: 'Mentor Code of Conduct', note: 'Rev. 1 (editorial corrections) · with commitment page' },
+      { file: 'member-code-of-conduct-rev1.pdf', title: 'Member Code of Conduct', note: 'Rev. 1 (editorial corrections) · with acknowledgement page' },
     ],
   },
   {
