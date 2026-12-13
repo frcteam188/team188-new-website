@@ -110,6 +110,9 @@ function page(meta, body) {
   }
   p, ul, ol, dl { margin: 0 0 0.09in; }
   p, li { text-wrap: pretty; orphans: 2; widows: 2; }
+  /* A lead-in label such as "Members shall:" stays on the same page as its list. */
+  p:has(> strong:only-child) { break-after: avoid; }
+  ul { break-before: avoid; }
   ul { padding-left: 0; list-style: none; }
   li { position: relative; padding-left: 0.18in; }
   li + li { margin-top: 0.03in; }
