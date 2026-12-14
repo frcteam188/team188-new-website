@@ -32,7 +32,8 @@ export const NAV: { name: string; url: string; cta?: boolean }[] = [
   { name: 'Outreach', url: '/outreach' },
   { name: 'Awards', url: '/awards' },
   { name: 'Sponsors', url: '/sponsors' },
-  { name: 'Contact Us', url: '/contact', cta: true },
+  { name: 'Contact', url: '/contact' },
+  { name: 'Sponsor Us', url: '/sponsorship', cta: true },
 ]
 
 /** Current sponsors, in display order. Logos live in public/assets/img/sponsors/. */

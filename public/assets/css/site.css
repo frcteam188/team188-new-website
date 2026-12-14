@@ -340,7 +340,7 @@ a {
 
 /* ---------------------------------------------------------------
    Header navigation: white on red, the current page underlined,
-   Contact as an outlined button, and a red mobile menu.
+   Sponsor Us as an outlined button, and a red mobile menu.
    Overrides the template rules in style.css.
 ---------------------------------------------------------------- */
 .navbar a,
@@ -359,7 +359,7 @@ a {
 .navbar a:not(.nav-cta)::after {
   content: "";
   position: absolute;
-  left: 50px;
+  left: 0;
   right: 0;
   bottom: 12px;
   height: 2px;
@@ -377,10 +377,10 @@ a {
   transform: none;
 }
 
-/* Contact: the one action in the header. */
+/* Sponsor Us: the one action in the header. */
 .navbar a.nav-cta,
 .navbar a.nav-cta:focus {
-  margin-left: 40px;
+  margin-left: 8px;
   padding: 9px 20px;
   border: 2px solid #fff;
   transition: background-color 0.2s ease-out, color 0.2s ease-out;
@@ -428,7 +428,6 @@ a {
   color: #fff;
 }
 .navbar-mobile a:not(.nav-cta)::after {
-  left: 0;
   right: auto;
   width: 2em;
   bottom: 10px;

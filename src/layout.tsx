@@ -40,7 +40,7 @@ const Header = ({ path, hero }: { path: string; hero?: boolean }) => (
                 href={item.url}
                 aria-current={isActive(item.url, path) ? 'page' : undefined}
               >
-                <strong>{item.name}</strong>
+                {item.name}
               </a>
             </li>
           ))}
@@ -59,7 +59,7 @@ const Footer = () => (
           <div class="col-lg-3 col-md-6 col-xs-12 footer-links">
             <h4>Useful Links</h4>
             <ul>
-              {NAV.filter((n) => n.url !== '/contact').map((n) => (
+              {NAV.filter((n) => !n.cta && n.url !== '/contact').map((n) => (
                 <li>
                   <i class="bi bi-chevron-right" aria-hidden="true" /> <a href={n.url}>{n.name === 'About' ? 'About us' : n.name}</a>
                 </li>
