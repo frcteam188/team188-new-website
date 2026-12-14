@@ -25,13 +25,14 @@ export const SOCIAL = [
 
 export const SPONSORSHIP_PDF = '/GeneralSponsorshipPackage_Team188.pdf'
 
-export const NAV = [
+/** Main navigation. `cta` renders the item as the outlined header button. */
+export const NAV: { name: string; url: string; cta?: boolean }[] = [
   { name: 'Home', url: '/' },
   { name: 'About', url: '/about' },
   { name: 'Outreach', url: '/outreach' },
   { name: 'Awards', url: '/awards' },
   { name: 'Sponsors', url: '/sponsors' },
-  { name: 'Contact Us', url: '/contact' },
+  { name: 'Contact Us', url: '/contact', cta: true },
 ]
 
 /** Current sponsors, in display order. Logos live in public/assets/img/sponsors/. */

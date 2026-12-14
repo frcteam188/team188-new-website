@@ -16,12 +16,26 @@
   var toggle = document.querySelector('.mobile-nav-toggle');
   var navbar = document.getElementById('navbar');
   if (toggle && navbar) {
-    toggle.addEventListener('click', function () {
-      var open = navbar.classList.toggle('navbar-mobile');
+    var setOpen = function (open) {
+      navbar.classList.toggle('navbar-mobile', open);
+      document.documentElement.classList.toggle('nav-open', open);
       toggle.classList.toggle('bi-list', !open);
       toggle.classList.toggle('bi-x', open);
       toggle.setAttribute('aria-expanded', String(open));
       toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    toggle.addEventListener('click', function () {
+      setOpen(!navbar.classList.contains('navbar-mobile'));
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navbar.classList.contains('navbar-mobile')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    // Widening past the mobile breakpoint with the menu open would leave the page locked.
+    window.matchMedia('(min-width: 992px)').addEventListener('change', function (mq) {
+      if (mq.matches) setOpen(false);
     });
   }
 

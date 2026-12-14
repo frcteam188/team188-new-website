@@ -36,7 +36,7 @@ const Header = ({ path, hero }: { path: string; hero?: boolean }) => (
           {NAV.map((item) => (
             <li>
               <a
-                class={isActive(item.url, path) ? 'active' : undefined}
+                class={[item.cta && 'nav-cta', isActive(item.url, path) && 'active'].filter(Boolean).join(' ') || undefined}
                 href={item.url}
                 aria-current={isActive(item.url, path) ? 'page' : undefined}
               >

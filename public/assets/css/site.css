@@ -337,3 +337,123 @@ a {
   padding: 0;
   color: var(--team-red);
 }
+
+/* ---------------------------------------------------------------
+   Header navigation: white on red, the current page underlined,
+   Contact as an outlined button, and a red mobile menu.
+   Overrides the template rules in style.css.
+---------------------------------------------------------------- */
+.navbar a,
+.navbar a:focus {
+  position: relative;
+  color: #fff;
+}
+.navbar a:hover,
+.navbar .active,
+.navbar .active:focus,
+.navbar li:hover > a {
+  color: #fff;
+}
+
+/* Underline marks the current page; a fainter one shows on hover. */
+.navbar a:not(.nav-cta)::after {
+  content: "";
+  position: absolute;
+  left: 50px;
+  right: 0;
+  bottom: 12px;
+  height: 2px;
+  background: currentColor;
+  opacity: 0;
+  transform: scaleX(0.4);
+  transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+}
+.navbar a:not(.nav-cta):hover::after {
+  opacity: 0.5;
+  transform: none;
+}
+.navbar a.active:not(.nav-cta)::after {
+  opacity: 1;
+  transform: none;
+}
+
+/* Contact: the one action in the header. */
+.navbar a.nav-cta,
+.navbar a.nav-cta:focus {
+  margin-left: 40px;
+  padding: 9px 20px;
+  border: 2px solid #fff;
+  transition: background-color 0.2s ease-out, color 0.2s ease-out;
+}
+.navbar a.nav-cta:hover,
+.navbar a.nav-cta.active,
+.navbar li:hover > a.nav-cta {
+  background: #fff;
+  color: var(--team-red);
+}
+
+/* Mobile menu: a red sheet under the header bar, logo kept on top. */
+#header .logo {
+  position: relative;
+  z-index: 2;
+}
+.navbar-mobile {
+  display: block;
+  z-index: 1;
+  background: var(--team-red);
+  overflow-y: auto;
+}
+.navbar-mobile .mobile-nav-toggle {
+  top: 22px;
+  right: 22px;
+}
+.navbar-mobile ul {
+  position: static;
+  margin: 96px 0 32px;
+  padding: 0 28px;
+  background: none;
+  overflow: visible;
+}
+.navbar-mobile li + li {
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+}
+.navbar-mobile a,
+.navbar-mobile a:focus,
+.navbar-mobile a:hover,
+.navbar-mobile .active,
+.navbar-mobile li:hover > a {
+  justify-content: flex-start;
+  padding: 16px 0;
+  font-size: 22px;
+  color: #fff;
+}
+.navbar-mobile a:not(.nav-cta)::after {
+  left: 0;
+  right: auto;
+  width: 2em;
+  bottom: 10px;
+}
+.navbar-mobile li:has(> .nav-cta) {
+  border-top: 0;
+  padding-top: 24px;
+}
+.navbar-mobile a.nav-cta,
+.navbar-mobile a.nav-cta:focus {
+  justify-content: center;
+  margin: 0;
+  padding: 14px 20px;
+  background: #fff;
+  color: var(--team-red);
+}
+
+/* Page behind the open mobile menu stays put. */
+html.nav-open {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar a::after,
+  .navbar a.nav-cta {
+    transition: none;
+  }
+}
